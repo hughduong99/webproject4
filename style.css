@@ -1,0 +1,249 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+.author {
+    text-align: center;
+}
+body {
+    margin: 0;
+    font-family: "Lora", serif;
+    background-color: #f9f0dc;
+    color: #333333;
+    line-height: 1.4;
+}
+h2 {
+    text-align: center;
+}
+.page-main {
+    max-width: 40em;
+    margin: 0 auto;
+    padding: 1.5rem 1.5rem 3rem;
+}
+p {
+    margin: 0 0 1rem;
+    text-align: left;
+    text-indent: 2em;
+}
+.site-title {
+    margin: 0;
+    font-size: 2rem;
+    text-align: center;
+}
+.chapter-title {
+    font-size: 1.9rem;
+    text-align: center;
+    margin: 1rem 0 1.5rem;
+}
+.site-header {
+    background-color: #e5d5b8;
+    border-bottom: 1px solid #cbb38a;
+    padding: 1rem 1.5rem;
+    text-align: center;
+}
+.top-nav,
+.bottom-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin: 0.5rem 0 0;
+}
+.top-nav a,
+.bottom-nav a {
+    text-decoration: none;
+    font-size: 0.95rem;
+    padding: 0.15rem 0.5rem;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    color: #442a16;
+}
+.top-nav a:hover,
+.top-nav a:focus-visible,
+.bottom-nav a:hover,
+.bottom-nav a:focus-visible {
+    border-color: #8a5a2f;
+    background-color: #f2e1c5;
+}
+
+.top-nav a[aria-current="page"],
+.bottom-nav a[aria-current="page"] {
+    border-color: #8a5a2f;
+    background-color: #8a5a2f;
+    color: #f9f0dc;
+}
+.chapter {
+    position: relative;
+}
+.chapter-image {
+    font-size: 0.76rem;
+    color: #5a4630;
+}
+
+.chapter-image img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.float-left {
+    float: left;
+    max-width: 40%;
+    margin: 0 2rem 1rem 1rem;
+}
+.float-right {
+    float: right;
+    max-width: 40%;
+    margin: 0 0 1rem 1rem;
+}
+
+/* Scene break */
+.scene-break {
+    text-align: center;
+    letter-spacing: 0.25em;
+    margin: 2rem 0;
+}
+
+.address-block {
+    font-style: italic;
+    font-size: 0.9rem;
+    margin: 1.5rem 0;
+    text-align: left;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.4;
+}
+
+.address-block p {
+    margin: 0.2rem 0;
+    text-indent: 0;
+}
+.address-block .line1 {
+    margin-left: 0;
+}
+.address-block .line2 {
+    margin-left: 1.5rem;
+}
+.address-block .line3 {
+    margin-left: 3rem;
+}
+.address-block .line4 {
+    margin-left: 4.5rem;
+}
+
+.poem-block {
+    width: 70%;
+    margin: 1.5rem 12.5rem;
+    text-align: left;
+    font-style: italic;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.poem-line {
+    margin: 0.3rem 0;
+    text-indent: 0;
+}
+.poem-line.in {
+    margin-left: 0;
+}
+
+.poem-line.out {
+    margin-left: 2rem;
+}
+
+.site-footer {
+    border-top: 1px solid #cbb38a;
+    background-color: #e5d5b8;
+    padding: 1rem 1.5rem 2rem;
+}
+
+.clear {
+    clear: both;
+}
+.credits {
+    margin: 0.5rem 0 0;
+    text-align: center;
+    font-size: 0.85rem;
+}
+.spiral-container {
+    position: relative;
+    width: 350px;
+    margin: 40px auto;
+    margin-top: 10px;
+    margin-bottom: -80px;
+    height: 1550px;
+    font-style: italic;
+    font-size: 0.9rem;
+}
+
+.spiral-line {
+    line-height: 0.8;
+    font-size: 0.85rem;
+    position: absolute;
+    white-space: nowrap;
+}
+
+a {
+    color: #8a5a2f;
+}
+a:hover,
+a:focus-visible {
+    color: #5e3a1d;
+}
+
+@media (max-width: 700px) {
+    .page-main {
+        padding-inline: 1rem;
+    }
+
+    .float-right {
+        float: none;
+        max-width: 100%;
+        margin: 0 0 1rem 0;
+    }
+}
+.start-btn {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 0.7rem 1.6rem;
+    background-color: #c7b89d;
+    color: #2e2e2e;
+    font-family: "Lora", serif;
+    font-size: 1.2rem;
+    text-decoration: none;
+    border-radius: 6px;
+    border: 1px solid #8c7a5a;
+    transition: 0.2s ease-in-out;
+}
+
+.start-btn:hover {
+    background-color: #b7a88d;
+    transform: translateY(-2px);
+}
+.chapter-nav {
+    display: flex;
+    justify-content: center;
+    gap: 1.2rem;
+    margin-top: -2.9rem;
+    margin-bottom: 2rem;
+}
+
+.nav-btn {
+    padding: 0.6rem 1.4rem;
+    background-color: #c7b89d;
+    border: 1px solid #8c7a5a;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: "Lora", serif;
+    color: #2e2e2e;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.nav-btn:hover {
+    background-color: #b7a88d;
+    transform: translateY(-2px);
+}
